@@ -1,29 +1,27 @@
 {
-	"$schema": "node_modules/wrangler/config-schema.json",
-	"name": "gitter-app",
-	"main": "server/src/index.ts",
-	"compatibility_date": "2026-03-17",
-	"assets": {
-		"directory": "client/dist",
-		"not_found_handling": "single-page-application",
-		"html_handling": "auto-trailing-slash",
-		"run_worker_first": [
-			"/api*"
-		]
-	},
-	"d1_databases": [
-		{
-			"binding": "DB",
-			"database_name": "gitter-db",
-			"database_id": "c8528066-f700-410b-b402-4a574e5933c2",
-			"remote": true
-		}
-	],
-	"kv_namespaces": [
-		{
-			"binding": "KV",
-			"id": "658e3b96f1c243c1a4170ddb89923c7e",
-			"remote": true
-		}
-	]
+    "$schema": "node_modules/wrangler/config-schema.json",
+    "name": "gitter-app",
+    "main": "server/src/index.ts",
+    "compatibility_date": "2026-03-17",
+    "assets": {
+        "directory": "client/dist",
+        "not_found_handling": "single-page-application",
+        "html_handling": "auto-trailing-slash",
+        "run_worker_first": ["/api*"]
+    },
+    "d1_databases": [
+        {
+            "binding": "DB",
+            "database_name": "gitter-db",
+            "database_id": "c8528066-f700-410b-b402-4a574e5933c2",
+            "remote": true
+        }
+    ],
+    "kv_namespaces": [
+        {
+            "binding": "KV",
+            "id": "658e3b96f1c243c1a4170ddb89923c7e",
+            "remote": true
+        }
+    ]
 }

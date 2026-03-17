@@ -4,23 +4,23 @@ import react from "@vitejs/plugin-react"
 import { defineConfig } from "vite"
 
 export default defineConfig({
-  root: path.resolve(__dirname, "client"),
-  plugins: [react(), tailwindcss()],
-  build: {
-    outDir: path.resolve(__dirname, "client/dist"),
-    emptyOutDir: true,
-  },
-  server: {
-    proxy: {
-      "/api": {
-        target: "http://127.0.0.1:8787",
-        changeOrigin: true,
-      },
+    root: path.resolve(__dirname, "client"),
+    plugins: [react(), tailwindcss()],
+    build: {
+        outDir: path.resolve(__dirname, "client/dist"),
+        emptyOutDir: true,
     },
-  },
-  resolve: {
-    alias: {
-      "@": path.resolve(__dirname, "./client/src"),
+    server: {
+        proxy: {
+            "/api": {
+                target: "http://127.0.0.1:8787",
+                changeOrigin: true,
+            },
+        },
     },
-  },
+    resolve: {
+        alias: {
+            "@": path.resolve(__dirname, "./client/src"),
+        },
+    },
 })
